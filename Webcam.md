@@ -7,7 +7,7 @@ I have gotten streaming to work with mjpg-streamer and also motion.
 This web site has some more info on getting audio:
 https://www.the-hawkes.de/a-raspberry-pi-powered-baby-monitor-12.html
 
-## Performance
+### Performance
 Resolution: 320x240  
 FPS (configured): 10  
 FPS (observed, est): 10  
@@ -17,16 +17,14 @@ CPU: 48%
 Software: mjpg-streamer  
 Client: Windows 7 / firefox  
 
-
-Performance
-Resolution: 320x240
-FPS (configured): 10
-FPS (observed, est): 10
-Network: wired
-Latency (est): .5 sec
-CPU: 37%
-Software: mjpg-streamer
-Client: Windows 7 / firefox
+Resolution: 320x240  
+FPS (configured): 10  
+FPS (observed, est): 10  
+Network: wired  
+Latency (est): .5 sec  
+CPU: 37%  
+Software: mjpg-streamer  
+Client: Windows 7 / firefox  
 
 
 ToDo:
