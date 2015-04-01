@@ -5,8 +5,9 @@ Performance was fine with my network, but could be problematic in a noisy enviro
 
 Summary:
 
-`wpa_cli
-scan`
+`wpa_cli`
+
+`scan`
 
 `scan_results`
 
