@@ -4,6 +4,7 @@ https://www.youtube.com/watch?v=UGuJrHVd8s8
 Performance was fine with my network, but could be problematic in a noisy environment.
 
 Summary:
+
 `wpa_cli`
 
 `scan`
