@@ -9,6 +9,16 @@ https://www.the-hawkes.de/a-raspberry-pi-powered-baby-monitor-12.html
 
 ### Performance
 Resolution: 320x240  
+FPS (configured): 20  
+FPS (observed, est): 20  
+Network: wireless  
+Latency (est): .5 sec  
+CPU: 73%  
+Software: mjpg-streamer  
+Client: Windows 7 / firefox  
+Notes: occasional hiccups in framerate  
+
+Resolution: 320x240  
 FPS (configured): 10  
 FPS (observed, est): 10  
 Network: wireless  
