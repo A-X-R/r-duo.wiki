@@ -8,6 +8,19 @@ This web site has some more info on getting audio:
 https://www.the-hawkes.de/a-raspberry-pi-powered-baby-monitor-12.html
 
 ### Performance
+Pi 2  
+Resolution: 320x240  
+FPS (configured): 20  
+FPS (observed, est): 20  
+Network: wireless  
+Latency (est): .5 sec  
+CPU: 21%  
+Software: mjpg-streamer  
+Client: Windows 7 / firefox  
+Notes: no stuttering  
+
+
+Original Pi
 Resolution: 320x240  
 FPS (configured): 20  
 FPS (observed, est): 20  
