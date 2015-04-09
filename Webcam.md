@@ -19,6 +19,7 @@ Software: mjpg-streamer
 Client: Windows 7 / firefox  
 Notes: no stuttering  
 
+Note - CPU usage of flite (text-to-speech) was minimal whilst running with mjpg-streamer.  
 
 Original Pi
 Resolution: 320x240  
