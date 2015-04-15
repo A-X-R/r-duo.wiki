@@ -1,5 +1,7 @@
 # Notes on the Webcam
 
+Gstreamer supports encoding audio/video with the GPU using the OpenMAX plugin.  The GPU can encode/decode 1080p30, so getting 480p30 shouldn't be an issue.  Here's a guide to setting up a the Raspberry Pi to send video via UDP to a Linux PC: http://emmanuelgranatello.blogspot.com/2013/10/raspberry-pi-gstreamer-streaming-h264.html
+
 The Webcam itself does have a microphone
 
 I have gotten streaming to work with mjpg-streamer and also motion.
