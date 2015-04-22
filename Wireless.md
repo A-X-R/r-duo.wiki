@@ -17,6 +17,6 @@ Summary:
 
 Will persist across reboots
 
-If the network does not have a password, use this:
-`set_network 0 key_mgmt NONE`
-instead of setting the psk.
+If the network does not have a password, use this:  
+`set_network 0 key_mgmt NONE`  
+instead of setting the psk.  
