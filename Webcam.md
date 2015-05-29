@@ -10,7 +10,10 @@ I have gotten streaming to work with mjpg-streamer and also motion.
 
 This web site has some more info on getting audio:
 https://www.the-hawkes.de/a-raspberry-pi-powered-baby-monitor-12.html
-
+### Script Stop and Start commands
+These commands are used to start/stop the script that will automatically attempt to connect to twitch on start-up or if a connection is lost during transmission. 
+Start: gst-launch-1.0
+Stop: killall -9
 ### Performance
 Pi 2  
 Resolution: 320x240  
